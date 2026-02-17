@@ -1,0 +1,9 @@
+feature,value
+on_time_payment_rate,0.18947509
+years_in_operation,0.149263654
+transactions_per_month,0.147914207
+revenue_volatility,0.119475026
+avg_transaction_value,0.116326165
+avg_monthly_revenue,0.110819629
+seasonality_strength,0.10750274
+missed_payments_last_12m,0.05922349
